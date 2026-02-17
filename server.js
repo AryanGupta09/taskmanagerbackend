@@ -17,7 +17,10 @@ const app = express();
 const corsOptions = {
   origin: process.env.CORS_ORIGIN 
     ? process.env.CORS_ORIGIN.split(',') 
-    : ['http://localhost:3000'],
+    : [
+        'http://localhost:3000',
+        'https://taskmanager-frontend-five-beta.vercel.app'
+      ],
   credentials: true,
   optionsSuccessStatus: 200
 };
